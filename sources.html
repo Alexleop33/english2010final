@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources · Who Gets the Work?</title>
+  <meta name="description" content="The annotated bibliography: 14 sources with summaries, conversation placement, and credibility notes.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/sources.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="index.html"><span class="dot" aria-hidden="true"></span>Who Gets the Work?</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="essay.html">Essay</a></li>
+        <li><a href="sources.html" aria-current="page">Sources</a></li>
+        <li><a href="source-map.html">Source Map</a></li>
+        <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <p class="eyebrow">Revised and Updated Annotated Bibliography</p>
+      <h1>Sources</h1>
+      <p class="lede">Research Question: How has A.I. affected the current job market?</p>
+      <p class="lede">Revised for the Midterm Portfolio. New since the source map assignment: Acemoglu et al., Babina et al., Brynjolfsson et al., and Hui and Reshef. I also fixed my summary for Abel et al. and my summary and credibility note for PwC after checking them against the original pages.</p>
+
+      <div class="controls">
+        <fieldset>
+          <legend>Filter by conversation placement</legend>
+          <div class="chip-group" id="placement-filter">
+            <button type="button" class="chip" data-placement="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-placement="positive" aria-pressed="false">Positive</button>
+            <button type="button" class="chip" data-placement="negative" aria-pressed="false">Negative</button>
+            <button type="button" class="chip" data-placement="neutral" aria-pressed="false">Neutral</button>
+          </div>
+        </fieldset>
+        <div>
+          <label for="source-search">Search sources</label>
+          <input class="search-input" id="source-search" type="search" placeholder="Try &quot;freelance&quot; or &quot;Brookings&quot;" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+      <ul class="source-list" id="source-list">
+        <noscript><li class="note"><p>JavaScript is off, so the source cards can't load. The full citations are in the <a href="essay.html#works-cited">Works Cited</a>.</p></li></noscript>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Alex Leppard · English 2010 · Salt Lake Community College</p>
+      <p><a href="about.html#ai-disclosure">A.I. use disclosure</a></p>
+    </div>
+  </footer>
+</body>
+</html>
