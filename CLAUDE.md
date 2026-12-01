@@ -47,6 +47,7 @@ Every page gets a footer link to the A.I. use disclosure.
 ### How to work with me
 
 - I'm a CS student who knows syntax better than systems. When you write something non-obvious, name the concept in one line (e.g., "event delegation," "CSS grid auto-fit," "same-origin policy") so I can look it up.
+- Ask me questions for clarification as needed instead of guessing.
 - Keep explanations short and put the code first. Commit after each page works.
 - For previewing, tell me to run `python3 -m http.server -d public` and open `http://localhost:8000`.
 
@@ -58,4 +59,4 @@ Every page gets a footer link to the A.I. use disclosure.
 4. `source-map.html`
 5. `about.html`
 6. An accessibility and mobile pass across all pages
-7. Deploy to GitHub Pages (main branch, root folder)
+7. Deploy to GitHub Pages (`.github/workflows/pages.yml` publishes `public/` on every push to `main`)

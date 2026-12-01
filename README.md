@@ -6,6 +6,6 @@ Website version of Alex Leppard's English 2010 Midterm Portfolio (SLCC, instruct
 Plain HTML, CSS, and JavaScript. No build step.
 
 - Open `public/index.html` directly, or preview with `python3 -m http.server -d public` and go to http://localhost:8000
-- Not deployed yet. GitHub Pages has to publish the `public/` folder.
+- Live at https://alexleop33.github.io/english2010final/ — GitHub Actions publishes `public/` on every push to `main`.
 
 Page text is copied word for word from `docs/portfolio.md`.
