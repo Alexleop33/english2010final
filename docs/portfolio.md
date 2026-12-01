@@ -240,4 +240,4 @@ Ozkan, Serdar, and Nicholas Sullivan. "Is AI Contributing to Rising Unemployment
 
 ## Source Map (Source Map Assignment)
 
-See `content/source-map.md` (Part 4 of the brief).
+See `docs/source-map.md` (Part 4 of the brief).

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Project brief (Parts 1–3 of BRIEF.md). Page text lives in `content/portfolio.md`; source map data in `content/source-map.md`.
+Project brief (Parts 1–3 of BRIEF.md). Page text lives in `docs/portfolio.md`; source map data in `docs/source-map.md`.
 
 ## Part 1: What this is
 
@@ -13,9 +13,9 @@ Project brief (Parts 1–3 of BRIEF.md). Page text lives in `content/portfolio.m
 ## Part 2: Tech constraints
 
 - Plain HTML, CSS, and JavaScript. No frameworks, no build step, no npm packages, no CDNs.
-- The site must work two ways: opening `index.html` directly from disk, and on GitHub Pages as-is.
-- Put source data in `js/sources.js` as a JS array (`const SOURCES = [...]`). Don't load a `.json` file with `fetch()`, because browsers block `fetch()` on `file://` URLs.
-- Use multiple pages (one HTML file per section), with one shared `css/styles.css` and one shared `js/main.js`. Copy the header and nav into each page by hand and keep them identical. The nav must work without JS.
+- The site must work two ways: opening `public/index.html` directly from disk, and on GitHub Pages as-is.
+- Put source data in `public/js/sources.js` as a JS array (`const SOURCES = [...]`). Don't load a `.json` file with `fetch()`, because browsers block `fetch()` on `file://` URLs.
+- Use multiple pages (one HTML file per section, all in `public/`), with one shared `public/css/styles.css` and one shared `public/js/main.js`. Copy the header and nav into each page by hand and keep them identical. The nav must work without JS.
 - Use semantic HTML (`header`, `nav`, `main`, `article`, `footer`). Build mobile-first. Everything must work from the keyboard with visible focus states, meet WCAG AA contrast, and respect `prefers-reduced-motion`.
 - Use a system font stack. No web fonts.
 - Keep the MLA conventions: in-text citations like (Brynjolfsson et al.) stay as written, and the Works Cited uses a hanging indent.
@@ -40,21 +40,21 @@ Every page gets a footer link to the A.I. use disclosure.
 
 ### Rules
 
-- **Don't rewrite, summarize, or "improve" my essay, reflection, annotations, author's note, or citations.** This is graded academic work. Copy it word for word from `content/portfolio.md`. Only UI labels and stat-card captions are new text.
-- Every number on the site must trace back to `content/portfolio.md`. Don't add statistics.
+- **Don't rewrite, summarize, or "improve" my essay, reflection, annotations, author's note, or citations.** This is graded academic work. Copy it word for word from `docs/portfolio.md`. Only UI labels and stat-card captions are new text.
+- Every number on the site must trace back to `docs/portfolio.md`. Don't add statistics.
 - Ask me before changing the A.I. use disclosure. I'll want to add that this website was built with Claude Code.
 
 ### How to work with me
 
 - I'm a CS student who knows syntax better than systems. When you write something non-obvious, name the concept in one line (e.g., "event delegation," "CSS grid auto-fit," "same-origin policy") so I can look it up.
 - Keep explanations short and put the code first. Commit after each page works.
-- For previewing, tell me to run `python3 -m http.server` and open `http://localhost:8000`.
+- For previewing, tell me to run `python3 -m http.server -d public` and open `http://localhost:8000`.
 
 ### Build order
 
-1. `css/styles.css` design tokens (color, spacing, type scale), the shared layout and nav, and `index.html`
+1. `public/css/styles.css` design tokens (color, spacing, type scale), the shared layout and nav, and `index.html`
 2. `essay.html`
-3. `js/sources.js` data, then `sources.html` with filter and search
+3. `public/js/sources.js` data, then `sources.html` with filter and search
 4. `source-map.html`
 5. `about.html`
 6. An accessibility and mobile pass across all pages

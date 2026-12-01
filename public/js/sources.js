@@ -1,4 +1,4 @@
-/* Annotated bibliography data, copied word for word from content/portfolio.md.
+/* Annotated bibliography data, copied word for word from docs/portfolio.md.
  * Text fields hold pre-escaped HTML (only <em>, <strong>, and <a> tags), so main.js
  * can use innerHTML safely: this data is local and trusted, never user input.
  * Kept as a JS file, not JSON + fetch(), because browsers block fetch() on file:// URLs. */
